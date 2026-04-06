@@ -38,7 +38,7 @@
       cursor: crosshair;
     }
 
-    /* ── SCANLINE OVERLAY ── */
+    /* SCANLINE OVERLAY */
     body::before {
       content: '';
       position: fixed;
@@ -54,7 +54,7 @@
       z-index: 999;
     }
 
-    /* ── NOISE GRAIN ── */
+    /* NOISE GRAIN */
     body::after {
       content: '';
       position: fixed;
@@ -67,7 +67,7 @@
       opacity: 0.4;
     }
 
-    /* ── AMBIENT GLOW BLOBS ── */
+    /* AMBIENT GLOW BLOBS */
     .glow-blob {
       position: fixed;
       border-radius: 50%;
@@ -85,7 +85,7 @@
       to   { transform: scale(1.15) translate(20px, -20px); }
     }
 
-    /* ── LAYOUT ── */
+    /* LAYOUT */
     main {
       position: relative;
       z-index: 1;
@@ -94,7 +94,7 @@
       padding: 60px 24px 100px;
     }
 
-    /* ── TOP BAR ── */
+    /* TOP BAR */
     .topbar {
       display: flex;
       align-items: center;
@@ -127,10 +127,8 @@
     }
     @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
 
-    /* ── HERO ── */
-    .hero {
-      margin-bottom: 80px;
-    }
+    /* HERO */
+    .hero { margin-bottom: 80px; }
     .hero-label {
       font-family: var(--mono);
       font-size: 12px;
@@ -190,10 +188,7 @@
       opacity: 0;
       animation: fadeDown 0.6s ease 0.55s forwards;
     }
-    .hero-title em {
-      color: var(--accent2);
-      font-style: normal;
-    }
+    .hero-title em { color: var(--accent2); font-style: normal; }
 
     .hero-desc {
       max-width: 520px;
@@ -205,7 +200,7 @@
       animation: fadeDown 0.6s ease 0.65s forwards;
     }
 
-    /* ── TERMINAL BLOCK ── */
+    /* TERMINAL BLOCK */
     .terminal {
       background: var(--bg2);
       border: 1px solid var(--border);
@@ -259,7 +254,7 @@
     }
     @keyframes cursorBlink { 0%,100%{opacity:1} 50%{opacity:0} }
 
-    /* ── SKILLS GRID ── */
+    /* SKILLS GRID */
     .section-label {
       font-family: var(--mono);
       font-size: 11px;
@@ -303,18 +298,8 @@
       box-shadow: 0 8px 32px rgba(0,212,255,0.1), 0 0 0 1px rgba(0,212,255,0.15);
     }
     .skill-icon { font-size: 22px; }
-    .skill-name {
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--text);
-      letter-spacing: 1px;
-    }
-    .skill-bar-track {
-      height: 3px;
-      background: var(--border);
-      border-radius: 99px;
-      overflow: hidden;
-    }
+    .skill-name { font-family: var(--mono); font-size: 12px; color: var(--text); letter-spacing: 1px; }
+    .skill-bar-track { height: 3px; background: var(--border); border-radius: 99px; overflow: hidden; }
     .skill-bar-fill {
       height: 100%;
       border-radius: 99px;
@@ -325,7 +310,7 @@
     }
     .skills-grid.visible .skill-bar-fill { transform: scaleX(1); }
 
-    /* ── TIMELINE ── */
+    /* TIMELINE */
     .timeline {
       margin-bottom: 60px;
       opacity: 0;
@@ -347,17 +332,10 @@
       width: 1px;
       background: linear-gradient(180deg, var(--border), transparent);
     }
-    .tl-year {
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--text-dim);
-      padding-top: 3px;
-      text-align: right;
-    }
+    .tl-year { font-family: var(--mono); font-size: 12px; color: var(--text-dim); padding-top: 3px; text-align: right; }
     .tl-dot {
       position: absolute;
-      left: 92px;
-      top: 5px;
+      left: 92px; top: 5px;
       width: 16px; height: 16px;
       border-radius: 50%;
       border: 2px solid var(--accent);
@@ -365,27 +343,11 @@
       box-shadow: 0 0 10px rgba(0,212,255,0.4);
     }
     .tl-content { padding-left: 28px; }
-    .tl-role {
-      font-family: var(--display);
-      font-size: 22px;
-      letter-spacing: 1px;
-      color: #fff;
-      margin-bottom: 4px;
-    }
-    .tl-company {
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--accent2);
-      margin-bottom: 10px;
-    }
-    .tl-desc {
-      font-size: 14px;
-      line-height: 1.7;
-      color: var(--text-dim);
-      font-weight: 300;
-    }
+    .tl-role { font-family: var(--display); font-size: 22px; letter-spacing: 1px; color: #fff; margin-bottom: 4px; }
+    .tl-company { font-family: var(--mono); font-size: 12px; color: var(--accent2); margin-bottom: 10px; }
+    .tl-desc { font-size: 14px; line-height: 1.7; color: var(--text-dim); font-weight: 300; }
 
-    /* ── CTA BUTTONS ── */
+    /* CTA BUTTONS */
     .cta-row {
       display: flex;
       flex-wrap: wrap;
@@ -438,7 +400,7 @@
       transform: translateY(-2px);
     }
 
-    /* ── FOOTER ── */
+    /* FOOTER */
     footer {
       margin-top: 100px;
       border-top: 1px solid var(--border);
@@ -454,13 +416,10 @@
       opacity: 0;
       animation: fadeUp 0.6s ease 1.3s forwards;
     }
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+    footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
 
-    /* ── ANIMATIONS ── */
+    /* ANIMATIONS */
     @keyframes fadeDown {
       from { opacity:0; transform: translateY(-18px); }
       to   { opacity:1; transform: translateY(0); }
@@ -470,7 +429,7 @@
       to   { opacity:1; transform: translateY(0); }
     }
 
-    /* ── RESPONSIVE ── */
+    /* RESPONSIVE */
     @media (max-width: 600px) {
       .hero-name { font-size: 56px; }
       .timeline-item { grid-template-columns: 70px 1fr; gap: 12px; }
@@ -482,14 +441,12 @@
 </head>
 <body>
 
-  <!-- Ambient background blobs -->
   <div class="glow-blob blob-1"></div>
   <div class="glow-blob blob-2"></div>
   <div class="glow-blob blob-3"></div>
 
   <main>
 
-    <!-- Top bar -->
     <div class="topbar">
       <div class="topbar-logo">RS<span>/</span>DEVOPS</div>
       <div class="topbar-status">
@@ -498,7 +455,6 @@
       </div>
     </div>
 
-    <!-- Hero -->
     <section class="hero">
       <div class="hero-label">// Engineer Profile</div>
       <h1 class="hero-name">
@@ -512,7 +468,6 @@
       </p>
     </section>
 
-    <!-- Terminal -->
     <div class="terminal">
       <div class="terminal-bar">
         <div class="dots">
@@ -528,10 +483,10 @@
           <span class="cmd">whoami --verbose</span>
         </div>
         <div class="output">
-          <span class="key">name</span>: <span class="val">Raul Shodmonbekov</span><br>
-          <span class="key">role</span>: <span class="val">DevOps Engineer</span><br>
-          <span class="key">stack</span>: <span class="val">K8s · ArgoCD · Helm · Kafka · Grafana</span><br>
-          <span class="key">env</span>:   <span class="val">GitOps / RKE2 / Rancher</span><br>
+          <span class="key">name</span>:   <span class="val">Raul Shodmonbekov</span><br>
+          <span class="key">role</span>:   <span class="val">DevOps Engineer</span><br>
+          <span class="key">stack</span>:  <span class="val">K8s · ArgoCD · Helm · Kafka · Grafana</span><br>
+          <span class="key">env</span>:    <span class="val">GitOps / RKE2 / Rancher</span><br>
           <span class="key">status</span>: <span class="tag">open_to_opportunities</span>
         </div>
         <br>
@@ -542,7 +497,6 @@
       </div>
     </div>
 
-    <!-- Skills -->
     <div class="section-label">// Core Stack</div>
     <div class="skills-grid" id="skillsGrid">
       <div class="skill-card">
@@ -587,7 +541,6 @@
       </div>
     </div>
 
-    <!-- Experience Timeline -->
     <div class="section-label">// Experience</div>
     <div class="timeline">
       <div class="timeline-item">
@@ -617,19 +570,23 @@
       </div>
     </div>
 
-    <!-- CTA Buttons -->
     <div class="cta-row">
-      <a href="cv.pdf" download class="btn btn-primary">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      <a href="RaulShodmonbekovCV.pdf" download class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
         Download CV
       </a>
       <a href="https://github.com/RAulshodmonbekov1107" target="_blank" rel="noopener" class="btn btn-ghost">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+        </svg>
         GitHub Profile
       </a>
     </div>
 
-    <!-- Footer -->
     <footer>
       <div>© 2025 Raul Shodmonbekov</div>
       <div>Built with <span style="color:var(--accent3)">♥</span> · <a href="mailto:raul@example.com">raul@example.com</a></div>
@@ -645,7 +602,7 @@
     }, { threshold: 0.2 });
     obs.observe(grid);
 
-    // Subtle mouse parallax on blobs
+    // Mouse parallax on blobs
     document.addEventListener('mousemove', e => {
       const mx = (e.clientX / window.innerWidth - 0.5) * 30;
       const my = (e.clientY / window.innerHeight - 0.5) * 30;
